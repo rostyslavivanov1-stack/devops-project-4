@@ -3,8 +3,8 @@ services:
     image: gitea/gitea:latest
     container_name: gitea
     environment:
-      - GITEA__security__EGRESS_MODE=strict
-      - GITEA__security__ALLOWED_HOST_LIST=jenkins:8080,172.25.0.0/16:8080
+      - GITEA__security__EGRESS_MODE=lax
+      - GITEA__security__ALLOWED_HOST_LIST=private
     ports:
       - "3000:3000"
     volumes:
