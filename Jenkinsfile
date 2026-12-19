@@ -5,7 +5,7 @@ pipeline {
         IMAGE_NAME = "ml-app"
         CONTAINER_NAME = "ml-app-prod"
         HOST_MODEL_DIR = "/opt/mlops/models/${TAG}"
-        ACCURACY_THRESHOLD = "0.90"
+        ACCURACY_THRESHOLD = "0.99"
     }
 
     stages {
