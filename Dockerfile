@@ -6,7 +6,7 @@ COPY requirements.txt .
 
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY app.py train_app.py test_app.py ./
+COPY app.py train_app.py test_app.py quality_gate.py ./
 
 EXPOSE 8000
 
