@@ -5,6 +5,7 @@ services:
     environment:
       - GITEA__security__EGRESS_MODE=lax
       - GITEA__security__ALLOWED_HOST_LIST=private
+      - GITEA__server__ROOT_URL=http://gitea:3000/
     ports:
       - "3000:3000"
     volumes:
